@@ -4,8 +4,8 @@ PHS is a framework developed since 2015.
 
 ## How it works
 1. [Entry points](https://github.com/tipul07/phs/wiki/Entry-points)
-2. Routing
-3. Handling request
+2. [Routing](https://github.com/tipul07/phs/wiki/Routing)
+3. [Handling request](https://github.com/tipul07/phs/wiki/Handling-request)
 4. Responding to a request
 
 ## Getting started
