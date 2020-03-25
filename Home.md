@@ -3,7 +3,7 @@
 PHS is a framework developed since 2015.
 
 ## How it works
-1. Entry points
+1. [Entry points](https://github.com/tipul07/phs/wiki/Entry-points)
 2. Handling request
 3. Responding to a request
 
